@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Runs one job list of this kit, K runs at a time, then zips the results. On Kaggle or on your own NVIDIA GPU machine.
 #   bash run.sh jobs_A.txt 3
-#   bash run.sh jobs_dial_peg.txt 4           # own GPU: these store camera images (~14 GB of memory each)
 #   KIT_SMOKE=1 bash run.sh jobs_A.txt 2      # ~10 min check: 2 short runs into runs_smoke/, zip not needed
 # Kaggle stops a notebook after 12 hours, so there no new run starts after 10 hours or when the longest finished run
 # would not fit in the time left, anything still running is stopped at 11 h 20 min, and the zip is written after
