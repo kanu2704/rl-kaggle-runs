@@ -13,9 +13,6 @@ the result.
 | B | `jobs_B.txt` | Hammer | 2 reward types × seeds 3, 4, 5 | 4–8 h |
 | C | `jobs_C.txt` | Dial Turn | 2 reward types × seeds 0, 1, 2 | 4–8 h |
 
-**Running the 42 Dial Turn / Peg Insert runs on your own GPU instead?** Those are not Kaggle runs: follow
-[DIAL_PEG_OWN_GPU.md](DIAL_PEG_OWN_GPU.md).
-
 ## What these experiments are (background, optional)
 
 Manaswi's study ([github.com/Manaswi2006/rl-oracle-testing](https://github.com/Manaswi2006/rl-oracle-testing))
@@ -144,6 +141,5 @@ When a saved version is finished (the version page says "Successful" or shows th
   a separate environment (`/kaggle/working/venv`), so Kaggle's own packages are not changed.
 - `run.sh`: runs the lines of one list, a few at a time, with time limits, and zips `runs/` at the end.
 - `jobs_A.txt`, `jobs_B.txt`, `jobs_C.txt`: one experiment per line, in Manaswi's own format:
-  `<result folder> env=<task> seed=<n> method=<env_dense|env_sparse>`. `jobs_dial_peg.txt` is the own-GPU list
-  ([DIAL_PEG_OWN_GPU.md](DIAL_PEG_OWN_GPU.md)). Results land in that folder with her layout
+  `<result folder> env=<task> seed=<n> method=<env_dense|env_sparse>`. Results land in that folder with her layout
   (`DONE`, `result.json`, `eval.csv`, `train.csv`, `stdout.log`, saved networks).
